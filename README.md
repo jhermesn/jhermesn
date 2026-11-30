@@ -32,6 +32,7 @@ I'm **Jorge Hermes**, a fifth-semester Software Engineering student at UEPA (4.0
 - **Software Engineer Intern @ COSANPA** — industrial monitoring systems, database modeling
 
 **🏆 Recognition**
+- **AWS Rising Star of the Year — AWS Community Awards LATAM 2026** — AWS award for community leaders across Latin America (User Groups, Student Builder Groups, Community Builders, Heroes), presented during AWS re:Invent 2026 in Las Vegas
 - **Speaker @ AWS Summit São Paulo 2026** — the only AWS Student Builder Group Leader in Brazil selected, talking DevOps at the Community Developer Lounge
 - **First GitHub Campus Expert in Northern Brazil**
 - **First AWS Student Builder Group Leader in Northern Brazil** — international reference of leadership & group success for SBGLs worldwide
