@@ -1,0 +1,36 @@
+name: Update Credly badges
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: credly
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Test
+        run: node --test .github/scripts/credly-readme.test.mjs
+
+      - name: Update README
+        run: node .github/scripts/credly-readme.mjs README.md
+        env:
+          CREDLY_USER: jhermesn
+
+      - name: Commit when the badges changed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: sincroniza credenciais do Credly" -- README.md
+          git push
