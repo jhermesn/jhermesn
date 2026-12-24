@@ -112,7 +112,6 @@ I'm **Jorge Hermes**, a fifth-semester Software Engineering student at UEPA (4.0
 - **[Redocted](https://jhermesn.dev/redocted/)** — daily game: reveal a redacted AWS or Kubernetes docs page by guessing words
 - **SIGRA** — led architecture, DevOps, infra & teams for an academic reservation system in production @ UEPA Ananindeua (software registration BR512026006789-8)
 - **[Kener](https://github.com/rajnandan1/kener)** — open-source contributor to a status page & uptime monitoring platform
-- **AWS Terraform modules** — public, reusable modules for EC2, VPC, Security Groups & Auto Scaling
 - **Roblox** — high-concurrency engineering on systems with 800M+ visits
 
 **🎯 Goal:** Specialize as a **DevSecOps Engineer**, automating and securing the full software delivery pipeline — from code to production.
